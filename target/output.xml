@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="10.883" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="Orange HRM Page Functionality check" name="Login the page with valida credentials" time="10.515">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)&quot; because &quot;StepPackage.OrangeStep.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "StepPackage.OrangeStep.driver" is null
+	at StepPackage.OrangeStep.user_enters_the_username_on_login_page(OrangeStep.java:24)
+	at ✽.User enters the Username on Login page(file:///C:/Users/Admin/eclipse-workspace/BDDCucumber/src/test/resources/orangeFeature.feature:5)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User is on Ornage HRM page............................................passed
+When User enters the Username on Login page.................................failed
+And User enters the Password on Login page..................................skipped
+And User clicks on Login Button in Login page...............................skipped
+Then User should see the Home Page..........................................skipped
+]]></system-out>
+</testcase>
+</testsuite>
